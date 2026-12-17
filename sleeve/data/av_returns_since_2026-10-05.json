@@ -63,12 +63,12 @@
    "through": "2026-11-11"
   },
   "MSFT": {
-   "r": -0.16071601,
-   "through": "2026-12-11"
+   "r": -0.19591378,
+   "through": "2026-12-16"
   },
   "PANW": {
-   "r": 0.08127643,
-   "through": "2026-12-11"
+   "r": 0.11925951,
+   "through": "2026-12-16"
   },
   "GOOGL": {
    "r": -0.22343767,
@@ -79,12 +79,12 @@
    "through": "2026-12-11"
   },
   "NVDA": {
-   "r": -0.4652987,
-   "through": "2026-12-11"
+   "r": -0.48396819,
+   "through": "2026-12-16"
   },
   "DDOG": {
-   "r": -0.40180526,
-   "through": "2026-12-11"
+   "r": -0.32601342,
+   "through": "2026-12-16"
   },
   "KLAC": {
    "r": -0.30001954,
@@ -212,5 +212,6 @@
   }
  },
  "pending": [],
- "priorityNextFetch": []
+ "priorityNextFetch": [],
+ "_note2": "ANALYTICS_FIXED_WINDOW endpoint froze at the 12/11 close on 12/14; key names now refreshed from raw TIME_SERIES_DAILY closes instead."
 }
